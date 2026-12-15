@@ -1,0 +1,5 @@
+/mnt/LinuxData/Rust/todolist/todoapp/target/debug/build/proc-macro2-861475bc4e2c6b76/build_script_build-861475bc4e2c6b76.d: /home/aseel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.107/build.rs
+
+/mnt/LinuxData/Rust/todolist/todoapp/target/debug/build/proc-macro2-861475bc4e2c6b76/build_script_build-861475bc4e2c6b76: /home/aseel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.107/build.rs
+
+/home/aseel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.107/build.rs:
