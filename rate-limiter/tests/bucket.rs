@@ -5,7 +5,7 @@ use std::time::{Duration, Instant};
 use rate_limiter::bucket::{Bucket, Quota, Take};
 
 fn quota() -> Quota {
-    Quota { capacity: 3, refill_per_second: 2.0, max_in_flight: 2 }
+    Quota { capacity: 3, refill_per_second: 2.0, max_in_flight: 10 }
 }
 
 #[test]
